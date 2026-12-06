@@ -1,7 +1,3 @@
-// ================================
-// 1. SELECT HTML ELEMENTS
-// ================================
-
 const passwordInput = document.getElementById("password");
 
 const lengthInput = document.getElementById("length");
@@ -22,11 +18,6 @@ const strengthFill = document.getElementById("strengthFill");
 const errorMessage = document.getElementById("errorMessage");
 const copyMessage = document.getElementById("copyMessage");
 
-
-// ================================
-// 2. CHARACTER SETS
-// ================================
-
 const characters = {
     uppercase: "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
     lowercase: "abcdefghijklmnopqrstuvwxyz",
@@ -34,10 +25,6 @@ const characters = {
     symbols: "!@#$%^&*()_+-=[]{}?"
 };
 
-
-// ================================
-// 3. RANDOM NUMBER FUNCTION
-// ================================
 
 function randomIndex(max) {
 
@@ -48,10 +35,6 @@ function randomIndex(max) {
     return array[0] % max;
 }
 
-
-// ================================
-// 4. SHUFFLE PASSWORD
-// ================================
 
 function shufflePassword(passwordArray) {
 
@@ -67,10 +50,6 @@ function shufflePassword(passwordArray) {
     return passwordArray.join("");
 }
 
-
-// ================================
-// 5. GENERATE PASSWORD
-// ================================
 
 function generatePassword() {
 
@@ -187,9 +166,6 @@ function generatePassword() {
 }
 
 
-// ================================
-// 6. PASSWORD STRENGTH
-// ================================
 
 function updateStrength(selectedCount) {
 
@@ -292,10 +268,6 @@ async function copyPassword() {
 }
 
 
-// ================================
-// 8. SHOW / HIDE PASSWORD
-// ================================
-
 function togglePassword() {
 
     if (passwordInput.type === "password") {
@@ -321,10 +293,6 @@ function togglePassword() {
 }
 
 
-// ================================
-// 9. UPDATE LENGTH
-// ================================
-
 lengthInput.addEventListener("input", function() {
 
     lengthValue.textContent = lengthInput.value;
@@ -338,20 +306,12 @@ lengthInput.addEventListener("input", function() {
 });
 
 
-// ================================
-// 10. BUTTON EVENTS
-// ================================
-
 generateBtn.addEventListener("click", generatePassword);
 
 copyBtn.addEventListener("click", copyPassword);
 
 togglePasswordBtn.addEventListener("click", togglePassword);
 
-
-// ================================
-// 11. OPTION EVENTS
-// ================================
 
 const checkboxes = [
     uppercaseCheckbox,
@@ -374,9 +334,5 @@ checkboxes.forEach(function(checkbox) {
 
 });
 
-
-// ================================
-// 12. INITIAL PASSWORD
-// ================================
 
 generatePassword();
