@@ -475,4 +475,25 @@ footer span {
     .secure-badge {
         font-size: 10px;
     }
+   /* Button hover effect */
+button:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+    transition: 0.3s ease;
 }
+
+/* Smooth page appearance */
+body {
+    scroll-behavior: smooth;
+}
+
+/* Better mobile layout */
+@media (max-width: 600px) {
+    button {
+        max-width: 100%;
+    }
+   }
+   }
+
+
+
