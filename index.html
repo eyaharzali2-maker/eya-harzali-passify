@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PASSIFY | Password Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background-shape shape-one"></div>
+    <div class="background-shape shape-two"></div>
+
+    <main class="container">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">✦</span>
+                PASSIFY
+            </div>
+
+            <div class="secure-badge">
+                <span class="secure-dot"></span>
+                Secure Generator
+            </div>
+        </header>
+
+        <!-- Introduction -->
+        <section class="intro">
+            <div class="main-icon">🔐</div>
+
+            <p class="subtitle">YOUR DIGITAL SECURITY STARTS HERE</p>
+
+            <h1>
+                Create a password
+                <span>that protects you.</span>
+            </h1>
+
+            <p class="description">
+                Generate strong, unique passwords in seconds.
+                Stay safe online with PASSIFY.
+            </p>
+        </section>
+
+        <!-- Generator Card -->
+        <section class="generator-card">
+
+            <div class="card-heading">
+                <div>
+                    <h2>Password Generator</h2>
+                    <p>Customize your password</p>
+                </div>
+
+                <span class="card-lock">🛡️</span>
+            </div>
+
+            <!-- Password Output -->
+            <div class="password-box">
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Your password will appear here"
+                    readonly
+                >
+
+                <button id="togglePassword" class="icon-btn"
+                    type="button" title="Show password">
+                    👁️
+                </button>
+
+                <button id="copyBtn" class="icon-btn"
+                    type="button" title="Copy password">
+                    📋
+                </button>
+
+            </div>
+
+            <p id="copyMessage" class="copy-message"></p>
+
+            <!-- Strength -->
+            <div class="strength-section">
+
+                <div class="strength-info">
+                    <span>Password Strength</span>
+                    <strong id="strengthText">Not generated</strong>
+                </div>
+
+                <div class="strength-bar">
+                    <div id="strengthFill"></div>
+                </div>
+
+            </div>
+
+            <!-- Length -->
+            <div class="option-section">
+
+                <div class="option-heading">
+                    <label for="length">Password Length</label>
+                    <span id="lengthValue">12</span>
+                </div>
+
+                <input
+                    type="range"
+                    id="length"
+                    min="6"
+                    max="32"
+                    value="12"
+                >
+
+                <div class="range-labels">
+                    <span>6 characters</span>
+                    <span>32 characters</span>
+                </div>
+
+            </div>
+
+            <!-- Character Options -->
+            <div class="option-section">
+
+                <h3>Customize your password</h3>
+
+                <div class="checkbox-list">
+
+                    <label class="check-option">
+                        <span>
+                            <strong>Uppercase Letters</strong>
+                            <small>A B C D ... Z</small>
+                        </span>
+                        <input type="checkbox" id="uppercase" checked>
+                    </label>
+
+                    <label class="check-option">
+                        <span>
+                            <strong>Lowercase Letters</strong>
+                            <small>a b c d ... z</small>
+                        </span>
+                        <input type="checkbox" id="lowercase" checked>
+                    </label>
+
+                    <label class="check-option">
+                        <span>
+                            <strong>Numbers</strong>
+                            <small>0 1 2 3 ... 9</small>
+                        </span>
+                        <input type="checkbox" id="numbers" checked>
+                    </label>
+
+                    <label class="check-option">
+                        <span>
+                            <strong>Symbols</strong>
+                            <small>! @ # $ % &</small>
+                        </span>
+                        <input type="checkbox" id="symbols">
+                    </label>
+
+                </div>
+
+            </div>
+
+            <!-- Error Message -->
+            <p id="errorMessage" class="error-message"></p>
+
+            <!-- Generate Button -->
+            <button id="generateBtn" class="generate-btn" type="button">
+                <span>✦</span>
+                Generate Password
+                <span>→</span>
+            </button>
+
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>✦ PASSIFY — Your security, your control.</p>
+            <span>Made with creativity & code.</span>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

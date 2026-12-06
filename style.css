@@ -1,0 +1,478 @@
+/* =========================
+   1. GENERAL SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #0d0b1a;
+    color: white;
+    min-height: 100vh;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* Background shapes */
+
+.background-shape {
+    position: fixed;
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    filter: blur(120px);
+    opacity: 0.25;
+    z-index: -1;
+}
+
+.shape-one {
+    background: #8b3dff;
+    top: -100px;
+    left: -100px;
+}
+
+.shape-two {
+    background: #00c8ff;
+    bottom: -120px;
+    right: -100px;
+}
+
+/* =========================
+   2. MAIN CONTAINER
+========================= */
+
+.container {
+    width: 90%;
+    max-width: 650px;
+    margin: auto;
+    padding: 30px 0;
+}
+
+/* =========================
+   3. HEADER
+========================= */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 55px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.logo-icon {
+    color: #a879ff;
+    font-size: 30px;
+}
+
+.secure-badge {
+    border: 1px solid #39304f;
+    background: #1c1830;
+    padding: 9px 14px;
+    border-radius: 30px;
+    font-size: 12px;
+    color: #c7b6e9;
+}
+
+.secure-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #42e6a4;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+
+/* =========================
+   4. INTRODUCTION
+========================= */
+
+.intro {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.main-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+    animation: float 3s ease-in-out infinite;
+}
+
+.subtitle {
+    color: #aa85ff;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 38px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+h1 span {
+    display: block;
+    background: linear-gradient(90deg, #b38aff, #55d9ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.description {
+    color: #a5a0b5;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* =========================
+   5. GENERATOR CARD
+========================= */
+
+.generator-card {
+    background: rgba(31, 26, 51, 0.85);
+    border: 1px solid #40345e;
+    border-radius: 22px;
+    padding: 28px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(15px);
+}
+
+.card-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.card-heading h2 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.card-heading p {
+    font-size: 12px;
+    color: #aaa2bc;
+}
+
+.card-lock {
+    font-size: 28px;
+}
+
+/* =========================
+   6. PASSWORD OUTPUT
+========================= */
+
+.password-box {
+    display: flex;
+    align-items: center;
+    background: #100e20;
+    border: 1px solid #554174;
+    border-radius: 12px;
+    padding: 8px 10px;
+    gap: 5px;
+}
+
+.password-box input {
+    flex: 1;
+    min-width: 0;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #d9c4ff;
+    font-size: 15px;
+    letter-spacing: 1px;
+    padding: 10px 5px;
+}
+
+.password-box input::placeholder {
+    color: #777087;
+    font-size: 12px;
+    letter-spacing: 0;
+}
+
+.icon-btn {
+    background: #28213d;
+    border: none;
+    border-radius: 8px;
+    padding: 9px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 16px;
+}
+
+.icon-btn:hover {
+    background: #7042a9;
+    transform: scale(1.08);
+}
+
+.copy-message {
+    color: #42e6a4;
+    font-size: 12px;
+    min-height: 20px;
+    margin-top: 7px;
+}
+
+/* =========================
+   7. PASSWORD STRENGTH
+========================= */
+
+.strength-section {
+    margin: 15px 0 25px;
+}
+
+.strength-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    margin-bottom: 10px;
+    color: #aaa2bc;
+}
+
+.strength-info strong {
+    color: #a879ff;
+}
+
+.strength-bar {
+    height: 6px;
+    background: #39334a;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#strengthFill {
+    height: 100%;
+    width: 0;
+    background: #777087;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+
+/* =========================
+   8. OPTIONS
+========================= */
+
+.option-section {
+    margin-bottom: 25px;
+}
+
+.option-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.option-heading span {
+    color: #c09aff;
+    background: #34244f;
+    padding: 5px 13px;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+input[type="range"] {
+    width: 100%;
+    accent-color: #a879ff;
+    cursor: pointer;
+}
+
+.range-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    color: #858095;
+    margin-top: 7px;
+}
+
+.option-section h3 {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+/* Checkboxes */
+
+.checkbox-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.check-option {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #29223e;
+    border: 1px solid #41345a;
+    border-radius: 10px;
+    padding: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.check-option:hover {
+    border-color: #a879ff;
+    background: #35294e;
+}
+
+.check-option strong {
+    display: block;
+    font-size: 11px;
+    margin-bottom: 5px;
+}
+
+.check-option small {
+    font-size: 10px;
+    color: #9991aa;
+}
+
+.check-option input {
+    accent-color: #a879ff;
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+/* =========================
+   9. GENERATE BUTTON
+========================= */
+
+.generate-btn {
+    width: 100%;
+    border: none;
+    border-radius: 12px;
+    padding: 16px;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+
+    background: linear-gradient(
+        100deg,
+        #8648e8,
+        #5269ee,
+        #16b9d6
+    );
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    box-shadow: 0 8px 25px rgba(128, 72, 232, 0.25);
+    transition: 0.3s;
+}
+
+.generate-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(128, 72, 232, 0.4);
+}
+
+.generate-btn:active {
+    transform: scale(0.98);
+}
+
+/* Error */
+
+.error-message {
+    color: #ff7777;
+    font-size: 12px;
+    margin-bottom: 12px;
+    min-height: 15px;
+}
+
+/* =========================
+   10. FOOTER
+========================= */
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #a29ab5;
+    font-size: 12px;
+    line-height: 2;
+}
+
+footer span {
+    font-size: 10px;
+    color: #706a82;
+}
+
+/* =========================
+   11. ANIMATIONS
+========================= */
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.password-box.generated {
+    animation: appear 0.4s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0.4;
+        transform: translateY(5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+   12. RESPONSIVE DESIGN
+========================= */
+
+@media screen and (max-width: 600px) {
+
+    .container {
+        width: 92%;
+        padding: 22px 0;
+    }
+
+    .header {
+        margin-bottom: 40px;
+    }
+
+    h1 {
+        font-size: 29px;
+    }
+
+    .description {
+        font-size: 12px;
+    }
+
+    .generator-card {
+        padding: 19px;
+    }
+
+    .checkbox-list {
+        grid-template-columns: 1fr;
+    }
+
+    .password-box input {
+        font-size: 12px;
+    }
+
+    .secure-badge {
+        font-size: 10px;
+    }
+}
